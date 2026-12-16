@@ -33,13 +33,16 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate contribution animation
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+      - name: Generate Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/contribution-snake.svg?palette=github
-            profile/contribution-snake-dark.svg?palette=github-dark
+          games: 'pacman'
+
+      - name: Copy Pac-Man contribution graphs
+        run: |
+          cp dist/pacman-contribution-graph.svg profile/pacman-contribution-graph.svg
+          cp dist/pacman-contribution-graph-dark.svg profile/pacman-contribution-graph-dark.svg
 
       - name: Commit updated visuals
         run: |

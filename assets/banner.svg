@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">HÜSEYİN CAN ÇALTI</title>
+  <desc id="desc">A animated ASCII name banner</desc>
+  <style>
+      :root { color-scheme: dark; }
+      .bg { fill: #0d1117; }
+      .cell, .base, .cipher, .typed, .cursor {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 17px;
+        font-weight: 700;
+        text-anchor: start;
+      }
+      .cell { fill: #a78bfa; animation: wave 5.6s linear infinite; }
+      @keyframes wave {
+        0% { fill: #a78bfa; }
+        35% { fill: #60a5fa; }
+        65% { fill: #22d3ee; }
+        100% { fill: #a78bfa; }
+      }
+      .base { fill: #dce5f2; }
+      
+      .cipher {
+        fill: #34d399;
+        display: none;
+        opacity: .46;
+      }
+      @supports (animation-name: decode) {
+        .cipher {
+          display: inline;
+          animation: decode 34s steps(1, end) infinite;
+        }
+      }
+      @keyframes decode {
+        0%, 4.4% { opacity: .46; }
+        4.5%, 100% { opacity: 0; }
+      }
+      .typed {
+        fill: #67e8f9;
+        opacity: 0;
+        animation: type-in 18s steps(1, end) infinite;
+      }
+      @keyframes type-in {
+        0% { opacity: 0; }
+        2% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+      
+      .subtitle {
+        fill: #8290a4;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+        letter-spacing: 2px;
+        text-anchor: middle;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cell, .cipher, .typed, .cursor { animation: none !important; }
+        .cipher, .cursor { display: none; }
+        .typed { opacity: 0; }
+      }
+    </style>
+  
+  <rect class="bg" width="1200" height="300"/>
+  <g aria-hidden="true">
+    <text class="cell" x="64.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-0.768s">█</text>
+<text class="cell" x="112.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.344s">█</text>
+<text class="cell" x="64.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-0.768s">█</text>
+<text class="cell" x="112.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.344s">█</text>
+<text class="cell" x="64.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-0.768s">█</text>
+<text class="cell" x="112.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.344s">█</text>
+<text class="cell" x="64.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-0.768s">█</text>
+<text class="cell" x="76.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-0.912s">█</text>
+<text class="cell" x="88.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.056s">█</text>
+<text class="cell" x="100.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.200s">█</text>
+<text class="cell" x="112.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.344s">█</text>
+<text class="cell" x="64.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-0.768s">█</text>
+<text class="cell" x="112.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.344s">█</text>
+<text class="cell" x="64.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-0.768s">█</text>
+<text class="cell" x="112.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.344s">█</text>
+<text class="cell" x="64.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-0.768s">█</text>
+<text class="cell" x="112.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.344s">█</text>
+<text class="cell" x="144.0" y="59.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.728s">█</text>
+<text class="cell" x="168.0" y="59.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.016s">█</text>
+<text class="cell" x="132.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.584s">█</text>
+<text class="cell" x="180.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.160s">█</text>
+<text class="cell" x="132.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.584s">█</text>
+<text class="cell" x="180.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.160s">█</text>
+<text class="cell" x="132.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.584s">█</text>
+<text class="cell" x="180.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.160s">█</text>
+<text class="cell" x="132.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.584s">█</text>
+<text class="cell" x="180.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.160s">█</text>
+<text class="cell" x="132.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.584s">█</text>
+<text class="cell" x="180.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.160s">█</text>
+<text class="cell" x="132.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.584s">█</text>
+<text class="cell" x="180.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.160s">█</text>
+<text class="cell" x="144.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.728s">█</text>
+<text class="cell" x="156.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-1.872s">█</text>
+<text class="cell" x="168.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.016s">█</text>
+<text class="cell" x="212.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.544s">█</text>
+<text class="cell" x="224.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.688s">█</text>
+<text class="cell" x="236.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.832s">█</text>
+<text class="cell" x="248.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.976s">█</text>
+<text class="cell" x="200.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.400s">█</text>
+<text class="cell" x="200.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.400s">█</text>
+<text class="cell" x="212.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.544s">█</text>
+<text class="cell" x="224.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.688s">█</text>
+<text class="cell" x="236.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.832s">█</text>
+<text class="cell" x="248.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.976s">█</text>
+<text class="cell" x="248.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.976s">█</text>
+<text class="cell" x="200.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.400s">█</text>
+<text class="cell" x="212.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.544s">█</text>
+<text class="cell" x="224.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.688s">█</text>
+<text class="cell" x="236.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-2.832s">█</text>
+<text class="cell" x="268.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.216s">█</text>
+<text class="cell" x="280.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.360s">█</text>
+<text class="cell" x="292.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.504s">█</text>
+<text class="cell" x="304.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.648s">█</text>
+<text class="cell" x="316.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.792s">█</text>
+<text class="cell" x="268.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.216s">█</text>
+<text class="cell" x="268.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.216s">█</text>
+<text class="cell" x="268.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.216s">█</text>
+<text class="cell" x="280.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.360s">█</text>
+<text class="cell" x="292.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.504s">█</text>
+<text class="cell" x="304.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.648s">█</text>
+<text class="cell" x="268.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.216s">█</text>
+<text class="cell" x="268.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.216s">█</text>
+<text class="cell" x="268.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.216s">█</text>
+<text class="cell" x="280.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.360s">█</text>
+<text class="cell" x="292.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.504s">█</text>
+<text class="cell" x="304.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.648s">█</text>
+<text class="cell" x="316.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-3.792s">█</text>
+<text class="cell" x="336.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.032s">█</text>
+<text class="cell" x="384.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.608s">█</text>
+<text class="cell" x="336.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.032s">█</text>
+<text class="cell" x="384.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.608s">█</text>
+<text class="cell" x="348.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.176s">█</text>
+<text class="cell" x="372.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.464s">█</text>
+<text class="cell" x="360.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.320s">█</text>
+<text class="cell" x="360.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.320s">█</text>
+<text class="cell" x="360.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.320s">█</text>
+<text class="cell" x="360.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.320s">█</text>
+<text class="cell" x="428.0" y="59.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.136s">█</text>
+<text class="cell" x="404.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.848s">█</text>
+<text class="cell" x="416.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.992s">█</text>
+<text class="cell" x="428.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.136s">█</text>
+<text class="cell" x="440.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.280s">█</text>
+<text class="cell" x="452.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.424s">█</text>
+<text class="cell" x="428.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.136s">█</text>
+<text class="cell" x="428.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.136s">█</text>
+<text class="cell" x="428.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.136s">█</text>
+<text class="cell" x="428.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.136s">█</text>
+<text class="cell" x="428.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.136s">█</text>
+<text class="cell" x="404.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.848s">█</text>
+<text class="cell" x="416.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-4.992s">█</text>
+<text class="cell" x="428.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.136s">█</text>
+<text class="cell" x="440.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.280s">█</text>
+<text class="cell" x="452.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.424s">█</text>
+<text class="cell" x="472.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.664s">█</text>
+<text class="cell" x="520.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.240s">█</text>
+<text class="cell" x="472.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.664s">█</text>
+<text class="cell" x="484.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.808s">█</text>
+<text class="cell" x="520.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.240s">█</text>
+<text class="cell" x="472.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.664s">█</text>
+<text class="cell" x="484.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.808s">█</text>
+<text class="cell" x="520.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.240s">█</text>
+<text class="cell" x="472.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.664s">█</text>
+<text class="cell" x="496.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.952s">█</text>
+<text class="cell" x="520.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.240s">█</text>
+<text class="cell" x="472.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.664s">█</text>
+<text class="cell" x="508.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.096s">█</text>
+<text class="cell" x="520.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.240s">█</text>
+<text class="cell" x="472.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.664s">█</text>
+<text class="cell" x="508.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.096s">█</text>
+<text class="cell" x="520.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.240s">█</text>
+<text class="cell" x="472.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-5.664s">█</text>
+<text class="cell" x="520.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.240s">█</text>
+<text class="cell" x="582.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.984s">█</text>
+<text class="cell" x="594.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.128s">█</text>
+<text class="cell" x="606.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.272s">█</text>
+<text class="cell" x="570.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.840s">█</text>
+<text class="cell" x="618.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.416s">█</text>
+<text class="cell" x="570.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.840s">█</text>
+<text class="cell" x="570.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.840s">█</text>
+<text class="cell" x="570.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.840s">█</text>
+<text class="cell" x="570.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.840s">█</text>
+<text class="cell" x="618.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.416s">█</text>
+<text class="cell" x="582.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-6.984s">█</text>
+<text class="cell" x="594.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.128s">█</text>
+<text class="cell" x="606.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.272s">█</text>
+<text class="cell" x="650.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.800s">█</text>
+<text class="cell" x="662.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.944s">█</text>
+<text class="cell" x="674.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.088s">█</text>
+<text class="cell" x="638.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.656s">█</text>
+<text class="cell" x="686.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.232s">█</text>
+<text class="cell" x="638.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.656s">█</text>
+<text class="cell" x="686.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.232s">█</text>
+<text class="cell" x="638.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.656s">█</text>
+<text class="cell" x="650.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.800s">█</text>
+<text class="cell" x="662.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.944s">█</text>
+<text class="cell" x="674.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.088s">█</text>
+<text class="cell" x="686.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.232s">█</text>
+<text class="cell" x="638.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.656s">█</text>
+<text class="cell" x="686.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.232s">█</text>
+<text class="cell" x="638.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.656s">█</text>
+<text class="cell" x="686.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.232s">█</text>
+<text class="cell" x="638.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-7.656s">█</text>
+<text class="cell" x="686.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.232s">█</text>
+<text class="cell" x="706.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.472s">█</text>
+<text class="cell" x="754.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.048s">█</text>
+<text class="cell" x="706.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.472s">█</text>
+<text class="cell" x="718.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.616s">█</text>
+<text class="cell" x="754.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.048s">█</text>
+<text class="cell" x="706.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.472s">█</text>
+<text class="cell" x="718.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.616s">█</text>
+<text class="cell" x="754.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.048s">█</text>
+<text class="cell" x="706.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.472s">█</text>
+<text class="cell" x="730.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.760s">█</text>
+<text class="cell" x="754.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.048s">█</text>
+<text class="cell" x="706.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.472s">█</text>
+<text class="cell" x="742.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.904s">█</text>
+<text class="cell" x="754.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.048s">█</text>
+<text class="cell" x="706.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.472s">█</text>
+<text class="cell" x="742.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.904s">█</text>
+<text class="cell" x="754.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.048s">█</text>
+<text class="cell" x="706.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-8.472s">█</text>
+<text class="cell" x="754.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.048s">█</text>
+<text class="cell" x="816.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.792s">█</text>
+<text class="cell" x="828.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.936s">█</text>
+<text class="cell" x="840.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.080s">█</text>
+<text class="cell" x="804.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.648s">█</text>
+<text class="cell" x="852.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.224s">█</text>
+<text class="cell" x="804.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.648s">█</text>
+<text class="cell" x="804.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.648s">█</text>
+<text class="cell" x="804.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.648s">█</text>
+<text class="cell" x="804.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.648s">█</text>
+<text class="cell" x="852.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.224s">█</text>
+<text class="cell" x="816.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.792s">█</text>
+<text class="cell" x="828.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.936s">█</text>
+<text class="cell" x="840.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.080s">█</text>
+<text class="cell" x="828.0" y="203.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.936s">█</text>
+<text class="cell" x="816.0" y="219.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-9.792s">█</text>
+<text class="cell" x="884.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.608s">█</text>
+<text class="cell" x="896.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.752s">█</text>
+<text class="cell" x="908.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.896s">█</text>
+<text class="cell" x="872.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.464s">█</text>
+<text class="cell" x="920.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.040s">█</text>
+<text class="cell" x="872.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.464s">█</text>
+<text class="cell" x="920.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.040s">█</text>
+<text class="cell" x="872.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.464s">█</text>
+<text class="cell" x="884.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.608s">█</text>
+<text class="cell" x="896.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.752s">█</text>
+<text class="cell" x="908.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.896s">█</text>
+<text class="cell" x="920.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.040s">█</text>
+<text class="cell" x="872.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.464s">█</text>
+<text class="cell" x="920.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.040s">█</text>
+<text class="cell" x="872.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.464s">█</text>
+<text class="cell" x="920.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.040s">█</text>
+<text class="cell" x="872.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-10.464s">█</text>
+<text class="cell" x="920.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.040s">█</text>
+<text class="cell" x="940.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.280s">█</text>
+<text class="cell" x="940.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.280s">█</text>
+<text class="cell" x="940.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.280s">█</text>
+<text class="cell" x="940.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.280s">█</text>
+<text class="cell" x="940.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.280s">█</text>
+<text class="cell" x="940.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.280s">█</text>
+<text class="cell" x="940.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.280s">█</text>
+<text class="cell" x="952.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.424s">█</text>
+<text class="cell" x="964.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.568s">█</text>
+<text class="cell" x="976.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.712s">█</text>
+<text class="cell" x="988.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-11.856s">█</text>
+<text class="cell" x="1008.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.096s">█</text>
+<text class="cell" x="1020.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.240s">█</text>
+<text class="cell" x="1032.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.384s">█</text>
+<text class="cell" x="1044.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.528s">█</text>
+<text class="cell" x="1056.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.672s">█</text>
+<text class="cell" x="1032.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.384s">█</text>
+<text class="cell" x="1032.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.384s">█</text>
+<text class="cell" x="1032.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.384s">█</text>
+<text class="cell" x="1032.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.384s">█</text>
+<text class="cell" x="1032.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.384s">█</text>
+<text class="cell" x="1032.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.384s">█</text>
+<text class="cell" x="1076.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.912s">█</text>
+<text class="cell" x="1088.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.056s">█</text>
+<text class="cell" x="1100.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.200s">█</text>
+<text class="cell" x="1112.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.344s">█</text>
+<text class="cell" x="1124.0" y="91.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.488s">█</text>
+<text class="cell" x="1100.0" y="107.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.200s">█</text>
+<text class="cell" x="1100.0" y="123.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.200s">█</text>
+<text class="cell" x="1100.0" y="139.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.200s">█</text>
+<text class="cell" x="1100.0" y="155.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.200s">█</text>
+<text class="cell" x="1100.0" y="171.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.200s">█</text>
+<text class="cell" x="1076.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-12.912s">█</text>
+<text class="cell" x="1088.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.056s">█</text>
+<text class="cell" x="1100.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.200s">█</text>
+<text class="cell" x="1112.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.344s">█</text>
+<text class="cell" x="1124.0" y="187.0" textLength="12" lengthAdjust="spacingAndGlyphs" style="animation-delay:-13.488s">█</text>
+  </g>
+  <text class="subtitle" x="600" y="270">software · systems · creative tools</text>
+</svg>
